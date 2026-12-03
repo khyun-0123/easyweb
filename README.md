@@ -4,7 +4,7 @@
 
 2026 천안형 글로벌 인재육성사업 · AX 액션러닝 · 개인 프로젝트 (1인 개발)
 
-![EasyWeb 쉬운 화면: "무엇을 하시겠어요?" 아래 검색 · 로그인 · 공지사항 · 학사정보 · 신청·조회 · 이용 안내 카드 6개와 「다시 찾기」 · 「다른 기능 보기」 버튼](https://raw.githubusercontent.com/khyun-0123/khyun-0123/main/easyweb/site-easy-mode.png)
+![EasyWeb 쉬운 화면: "무엇을 하시겠어요?" 아래 검색 · 로그인 · 공지사항 · 학사정보 · 신청·조회 · 이용 안내 카드 6개와 「다시 찾기」 · 「다른 기능 보기」 버튼](docs/images/site-easy-mode.png)
 
 <p align="center"><sub>쉬운 화면 (v0.10) — 테스트용 가상 대학 페이지에 적용한 실제 화면. 원래 사이트는 그대로 두고, 그 위에 큰 카드로 다시 보여 줍니다</sub></p>
 
@@ -48,8 +48,8 @@ flowchart LR
 ### ① 원본 페이지 → 쉬운 화면
 
 <p align="left">
-  <img src="https://raw.githubusercontent.com/khyun-0123/khyun-0123/main/easyweb/site-original.png" width="48%" alt="원본: 가상대학교 테스트 페이지">
-  <img src="https://raw.githubusercontent.com/khyun-0123/khyun-0123/main/easyweb/easy-screen.png" width="48%" alt="EasyWeb 쉬운 화면">
+  <img src="docs/images/site-original.png" width="48%" alt="원본: 가상대학교 테스트 페이지">
+  <img src="docs/images/easy-screen.png" width="48%" alt="EasyWeb 쉬운 화면">
   <br>
   <sub>왼쪽: 테스트용 가상 대학 페이지(실제 대학 사이트가 아님) · 오른쪽: 같은 페이지의 쉬운 화면</sub>
 </p>
@@ -59,15 +59,15 @@ flowchart LR
 ### ② 「다른 기능 보기」 — 처음 6개 다음
 
 <p align="left">
-  <img src="https://raw.githubusercontent.com/khyun-0123/khyun-0123/main/easyweb/other-functions.png" width="48%" alt="첫 기능 화면">
-  <img src="https://raw.githubusercontent.com/khyun-0123/khyun-0123/main/easyweb/other-functions-next.png" width="48%" alt="다른 기능 보기 화면">
+  <img src="docs/images/other-functions.png" width="48%" alt="첫 기능 화면">
+  <img src="docs/images/other-functions-next.png" width="48%" alt="다른 기능 보기 화면">
   <br>
   <sub>처음엔 최대 6개, 더 필요하면 카드 위 큰 버튼 「다른 기능 보기 →」 · 「← 이전 기능」</sub>
 </p>
 
 ### ③ 좁은 화면
 
-<img src="https://raw.githubusercontent.com/khyun-0123/khyun-0123/main/easyweb/mobile-layout.png" width="38%" alt="390px 너비에서 재배치된 쉬운 화면">
+<img src="docs/images/mobile-layout.png" width="38%" alt="390px 너비에서 재배치된 쉬운 화면">
 
 <sub>390px 너비에서 카드가 한 줄로 재배치됩니다. 320 · 390 · 720 · 1440px와 강제 색상 · 모션 줄이기 상태를 자동으로 검사합니다</sub>
 
